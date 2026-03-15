@@ -1,0 +1,65 @@
+# Xcode
+DerivedData/
+build/
+archive/
+*.xcarchive
+*.ipa
+*.dSYM.zip
+*.dSYM
+xcuserdata/
+*.xcuserstate
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Build scripts output
+Release/
+build_old_20260312/
+tmp_downloaded/
+tmp_shots/
+generic/
+iphoneos26.2/
+
+# Large media files
+*.MP4
+demo.mp4
+
+# Temp files
+b2c45e8e-67ca-43b8-a08c-f3c8efd78f68
+A7X78RHFU7
+-allowProvisioningUpdates
+-archivePath
+-authenticationKeyID
+-authenticationKeyIssuerID
+-authenticationKeyPath
+-configuration
+-destination
+-exportArchive
+-exportOptionsPlist
+-exportPath
+-project
+-scheme
+-sdk
+CODE_SIGN_STYLE=Automatic
+DEVELOPMENT_TEAM=8UTGJ9D5B6
+
+# Playwright MCP logs
+.playwright-mcp/
+
+# Python
+__pycache__/
+*.pyc
